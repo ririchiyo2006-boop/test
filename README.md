@@ -9,10 +9,10 @@ Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dà
 
 | STT | Họ và tên | Công việc phụ trách |
 | :---: | :--- | :--- |
-| 1 | Lê Minh Hà - NT | Trang chủ , Header/Footer, Pop-up ưu đãi, Về chúng tôi|
+| 1 | Lê Minh Hà - NT | Trang chủ , Pop-up ưu đãi, Về chúng tôi|
 | 2 | Vũ Bảo Hân | Giỏ hàng , Thanh toán , Live chat |
-| 3 | Nguyễn Kim Chi | Chi tiết sản phẩm , Tìm kiếm , Lọc sản phẩm , Wishlist |
-| 4 | Ngô Thị Linh Chi | Tin tức , Viết bài cho mục hỗ trợ đặt hàng / thanh toán /khai trương , Quick view , Liên hệ |
+| 3 | Nguyễn Kim Chi | Cửa hàng , Tìm kiếm , Wishlist |
+| 4 | Ngô Thị Linh Chi | Viết bài cho mục tin tức / hỗ trợ đặt hàng / thanh toán /khai trương , Quick view , Liên hệ |
 
 ## 3. Các chức năng chính
 
