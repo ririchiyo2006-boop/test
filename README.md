@@ -43,4 +43,16 @@ Chạm Hoa là website bán hoa tươi trực tuyến (Front-end) được xây 
 ## 5. Hướng dẫn chạy dự án
 1. Tải mã nguồn về máy hoặc clone repository:
    ```bash
-   git clone
+   git clone [Điền link repository GitHub của nhóm tại đây]
+   ```
+2. Mở thư mục dự án bằng Visual Studio Code.
+3. Mở file `index.html` trực tiếp trên trình duyệt hoặc chạy bằng tiện ích **Live Server** trong VS Code.
+
+## 6. Nguồn thư viện, hình ảnh và tài nguyên tham khảo
+- **Bootstrap 4.5.2:** https://getbootstrap.com/
+- **jQuery 3.5.1:** https://jquery.com/
+- **Popper.js 1.16.1:** https://popper.js.org/
+- **Font Awesome 5.15.1 (Biểu tượng):** https://fontawesome.com/
+- **Google Fonts (`Nunito`, `Playfair Display`):** https://fonts.google.com/
+- **Hình ảnh sản phẩm & banner:** `[Điền nguồn ảnh nhóm bạn đã lấy, ví dụ: Pinterest, Unsplash, Canva...]`
+- **Tài liệu tham khảo kỹ thuật:** MDN Web Docs (https://developer.mozilla.org/), W3Schools (https://www.w3schools.com/)
