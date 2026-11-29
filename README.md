@@ -36,17 +36,17 @@ Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dà
 
 ## 4. Công nghệ sử dụng
 
-- **Ngôn ngữ:** HTML5, CSS3 (CSS Variables, Flexbox, Responsive Media Queries), JavaScript
+- **Ngôn ngữ:** HTML5, CSS3 , JavaScript
 - **Thư viện & Framework:**
-  - Bootstrap 4.5.2 (hệ thống lưới, Navbar, Card, Modal, Form Validation)
-  - jQuery 3.5.1 (xử lý sự kiện DOM, hiệu ứng giao diện, lọc và sắp xếp sản phẩm)
+  - Bootstrap 4.5.2 
+  - jQuery 3.5.1 
   - Popper.js 1.16.1
-  - Font Awesome 5.15.1 (hệ thống biểu tượng)
+  - Font Awesome 5.15.1 
 - **Font chữ:** Google Fonts (`Nunito`, `Playfair Display`)
 - **API tích hợp:** VietQR (`https://img.vietqr.io/`) để tự động tạo mã QR chuyển khoản ngân hàng theo tổng tiền và mã đơn hàng trong bước thanh toán
 - **Lưu trữ phía trình duyệt:**
-  - `localStorage`: lưu giỏ hàng (`chamhoa_cart`), lịch sử đơn hàng (`chamhoa_orders`), danh sách yêu thích (`wishlistHoa`), danh mục và từ khóa tìm kiếm (`nhoDanhMuc`, `nhoTuKhoa`), lịch sử hội thoại và số điện thoại khách hàng (`chamhoa_chat`, `chamhoa_chat_leads`, `chamhoa_chat_seen`)
-  - `sessionStorage`: giữ trạng thái đóng/mở của khung Livechat (`chamhoa_chat_open`) khi người dùng chuyển trang trong cùng phiên
+  - `localStorage`: lưu giỏ hàng , lịch sử đơn hàng , danh sách yêu thích , danh mục và từ khóa tìm kiếm , lịch sử hội thoại và số điện thoại khách hàng 
+  - `sessionStorage`: giữ trạng thái đóng/mở của khung Livechat khi người dùng chuyển trang trong cùng phiên
 
 ## 5. Hướng dẫn chạy dự án
 
@@ -58,7 +58,7 @@ Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dà
 3. Chạy dự án bằng một trong hai cách:
    - **Cách 1 (Khuyên dùng):** Cài đặt tiện ích **Live Server** trong VS Code, chuột phải vào file `index.html` và chọn **Open with Live Server**.
    - **Cách 2:** Mở trực tiếp file `index.html` bằng trình duyệt web (Chrome, Edge, Safari...).
-4. *Lưu ý:* Cần có kết nối Internet để tải các thư viện CDN (Bootstrap, jQuery, Font Awesome, Google Fonts) và tạo mã QR thanh toán qua VietQR.
+   *Lưu ý:* Cần có kết nối Internet để tải các thư viện CDN (Bootstrap, jQuery, Font Awesome, Google Fonts) và tạo mã QR thanh toán qua VietQR.
 
 ## 6. Nguồn thư viện, hình ảnh, biểu tượng và mã nguồn tham khảo
 
