@@ -52,7 +52,7 @@ Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dà
 
 1. Tải mã nguồn về máy hoặc clone repository từ GitHub:
    ```bash
-   git clone [Điền link repository GitHub của nhóm tại đây]
+   git clone [https://github.com/ririchiyo115-jpg/WEB-Cham-Hoa.git]
    ```
 2. Mở thư mục dự án bằng **Visual Studio Code**.
 3. Chạy dự án bằng một trong hai cách:
