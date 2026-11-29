@@ -48,11 +48,23 @@ Chạm Hoa là website bán hoa tươi trực tuyến (Front-end) được xây 
 2. Mở thư mục dự án bằng Visual Studio Code.
 3. Mở file `index.html` trực tiếp trên trình duyệt hoặc chạy bằng tiện ích **Live Server** trong VS Code.
 
-## 6. Nguồn thư viện, hình ảnh và tài nguyên tham khảo
-- **Bootstrap 4.5.2:** https://getbootstrap.com/
-- **jQuery 3.5.1:** https://jquery.com/
-- **Popper.js 1.16.1:** https://popper.js.org/
-- **Font Awesome 5.15.1 (Biểu tượng):** https://fontawesome.com/
-- **Google Fonts (`Nunito`, `Playfair Display`):** https://fonts.google.com/
-- **Hình ảnh sản phẩm & banner:** `[Điền nguồn ảnh nhóm bạn đã lấy, ví dụ: Pinterest, Unsplash, Canva...]`
-- **Tài liệu tham khảo kỹ thuật:** MDN Web Docs (https://developer.mozilla.org/), W3Schools (https://www.w3schools.com/)
+## 6. Nguồn thư viện, hình ảnh, biểu tượng và mã nguồn tham khảo
+
+### Thư viện & Font chữ
+- **Bootstrap 4.5.2** (hệ thống lưới, Navbar, Card, Modal): https://getbootstrap.com/docs/4.5/
+- **jQuery 3.5.1** (xử lý sự kiện và hiệu ứng giao diện): https://jquery.com/
+- **Popper.js 1.16.1** (hỗ trợ vị trí thành phần của Bootstrap): https://popper.js.org/
+- **Google Fonts** (`Nunito`, `Playfair Display`): https://fonts.google.com/
+
+### Biểu tượng (Icons)
+- **Font Awesome 5.15.1 Free** (các icon đồng hồ, điện thoại, giỏ hàng, tìm kiếm, tài khoản, cam kết dịch vụ, mạng xã hội): https://fontawesome.com/
+
+### Hình ảnh
+- **Logo và Banner khuyến mãi (`logo 4.png`, `banner-dai.jpg`, `popopp.png`):** Tự thiết kế trên Canva (https://www.canva.com/) *[sửa lại nếu nhóm bạn dùng công cụ khác]*
+- **Ảnh sản phẩm hoa và chủ đề (`sp1.jpg` – `sp9.jpg`, `cat1.jpg` – `cat3.jpg`):** `[Điền nguồn ảnh cụ thể, ví dụ: Pinterest / Unsplash / tên trang web lấy ảnh]`
+- **Ảnh bài viết tin tức (`news1.jpg` – `news3.jpg`):** `[Điền nguồn ảnh cụ thể]`
+
+### Đoạn mã & Tài liệu tham khảo
+- **Cấu trúc Navbar, Modal Đăng nhập/Đăng ký và Pop-up:** Tham khảo từ tài liệu chính thức của Bootstrap 4 (https://getbootstrap.com/docs/4.5/components/modal/ và https://getbootstrap.com/docs/4.5/components/navbar/).
+- **Lưu trữ dữ liệu bằng `localStorage` và đọc tham số URL (`URLSearchParams`):** Tham khảo cú pháp từ MDN Web Docs (https://developer.mozilla.org/) và W3Schools (https://www.w3schools.com/).
+- **Công cụ hỗ trợ debug và tối ưu giao diện:** Gemini AI (hỗ trợ xử lý lỗi xung đột bộ lọc `localStorage`, cố định thanh Top Bar `sticky-top`, giả lập luồng đăng nhập và kiểm tra lỗi thẻ HTML).
