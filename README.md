@@ -1,4 +1,4 @@
-# Chạm Hoa — Website Bán Hoa Tươi Trực Tuyến
+# Chạm Hoa — Website bán hoa tươi trực tuyến
 
 ## 1. Mô tả dự án
 Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dàng (tông màu hồng – kem), thân thiện với người dùng , cho phép người dùng xem các mẫu hoa theo chủ đề (Tình yêu, Tốt nghiệp, Khai trương) với những chức năng khác nhau.
