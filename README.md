@@ -1,4 +1,4 @@
-# Chạm Hoa — Website bán hoa tươi trực tuyến
+ # Chạm Hoa — Website bán hoa tươi trực tuyến
 
 ## 1. Mô tả dự án
 Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dàng (tông màu hồng – kem), thân thiện với người dùng , cho phép người dùng xem các mẫu hoa theo chủ đề (Tình yêu, Tốt nghiệp, Khai trương) với những chức năng khác nhau.
@@ -58,7 +58,7 @@ Chạm Hoa là website bán hoa tươi trực tuyến mang phong cách dịu dà
 3. Chạy dự án bằng một trong hai cách:
    - **Cách 1 (Khuyên dùng):** Cài đặt tiện ích **Live Server** trong VS Code, chuột phải vào file `index.html` và chọn **Open with Live Server**.
    - **Cách 2:** Mở trực tiếp file `index.html` bằng trình duyệt web (Chrome, Edge, Safari...).
-   *Lưu ý:* Cần có kết nối Internet để tải các thư viện CDN (Bootstrap, jQuery, Font Awesome, Google Fonts) và tạo mã QR thanh toán qua VietQR.
+   **Lưu ý:* Cần có kết nối Internet để tải các thư viện CDN (Bootstrap, jQuery, Font Awesome, Google Fonts) và tạo mã QR thanh toán qua VietQR.
 
 ## 6. Nguồn thư viện, hình ảnh, biểu tượng và mã nguồn tham khảo
 
