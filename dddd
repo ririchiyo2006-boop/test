@@ -1,0 +1,9 @@
+## Entry 01
+- Công cụ: Gemini
+- Ngày: 24/10/2026
+- Mục đích: Gợi ý cấu trúc bố cục trang chủ (Homepage) và căn chỉnh giao diện dựa trên template mẫu
+- Tóm tắt prompt: Nhờ AI phân tích và gợi ý sơ đồ bố cục chuẩn cho trang web bán hoa (gồm Header sticky-top, Banner, Khối danh mục, Top bán chạy, Ưu đãi và Footer), đồng thời hỗ trợ fix lỗi tràn lề trên mobile.
+- Đầu ra đã dùng: Gợi ý sơ đồ khối layout và các đoạn mã HTML/CSS mẫu cho các section trang chủ.
+- Cách kiểm chứng: Chạy thử trên trình duyệt (Chrome/Edge), test tính tương thích giao diện (Responsive) trên cả màn hình máy tính lẫn điện thoại, review trực tiếp cùng các thành viên trong nhóm.
+- File/commit liên quan: index.html, main.css, commit [Điền mã commit của bạn]
+```[cite: 13, 14]
